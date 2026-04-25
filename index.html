@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructional Design</title>
+    <link rel="stylesheet" href="one.css">
+</head>
+<body>
+
+    <!-- Заголовок -->
+    <div class="header">INSTRUCTIONAL DESIGN</div>
+
+    <!-- Горизонтальное меню (код из методички) -->
+    <div class="nav">
+        <a class="pt" href="#">Главная</a>
+        <a class="pt" href="#">Отделы продаж</a>
+        <a class="pt" href="#">Поставщики</a>
+        <a class="pt" href="#">Контакты</a>
+        <a class="pt" href="#">О нас</a>
+    </div>
+
+    <!-- Трёхколоночный макет -->
+    <div class="wrapper">
+        
+        <!-- 1. Левый блок (float: left) -->
+        <div class="left-col">
+            <h3>Новости</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In accumsan varius ornare...</p>
+            <p>Curabitur est purus, dapibus vulputate urna et, euismod faucibus lacus. Vivamus euismod...</p>
+            <p>Proin incidunt exercitationem quibusdam reprehenderit harum asperiores. Qui natus voluptates optio!</p>
+        </div>
+
+        <!-- 2. Правый блок (float: right) -->
+        <div class="right-col">
+            <h3>Контакты</h3>
+            <p><strong>Адрес:</strong> г. Москва, ул. Академика Королева 12</p>
+            <p><strong>Телефон:</strong> 8-999-999-99-99</p>
+            
+            <h3>Услуги</h3>
+            <ul>
+                <li>Разработка дизайна</li>
+                <li>Разработка веб-приложений</li>
+                <li>Разработка веб-сервисов</li>
+            </ul>
+        </div>
+
+        <!-- 3. Центральный блок (overflow: hidden) !!! ДОЛЖЕН БЫТЬ ПОСЛЕДНИМ !!! -->
+        <div class="center-col">
+            <!-- Блоки с эффектом наплывания (адаптировано из .base и .layer методички) -->
+            <div class="base">
+                <div class="txt">RSS</div>
+                <div class="layer">Лента</div>
+            </div>
+            <div class="base">
+                <div class="txt">RSS</div>
+                <div class="layer">Новости</div>
+            </div>
+            <div class="base">
+                <div class="txt">Tw</div>
+                <div class="layer">Twitter</div>
+            </div>
+            <div class="base">
+                <div class="txt">In</div>
+                <div class="layer">LinkedIn</div>
+            </div>
+            <div class="base">
+                <div class="txt">RSS</div>
+                <div class="layer">Обновления</div>
+            </div>
+            <div class="base">
+                <div class="txt">Tw</div>
+                <div class="layer">Твиттер</div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
